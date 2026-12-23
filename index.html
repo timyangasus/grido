@@ -60,8 +60,6 @@ html,body{height:100%;margin:0;padding:0;overflow:hidden;position:fixed;width:10
 #albumPanel.welcome .empty-hint{gap:18px;padding:40px}
 #albumPanel.welcome .empty-hint svg{width:96px;height:96px;opacity:.8}
 #albumPanel.welcome .empty-hint p{font-size:17px;font-weight:600;opacity:.9}
-#albumPanel.welcome .empty-hint small{display:block}
-.empty-hint small{display:none;font-size:13px;opacity:.5;margin-top:-10px}
 .iBtn{background:none;border:none;cursor:pointer;width:36px;height:36px;display:flex;align-items:center;justify-content:center;border-radius:50%;color:var(--w)}
 .iBtn:active{background:var(--s2)}
 .iBtn.dim{opacity:.2;pointer-events:none}
@@ -156,7 +154,7 @@ html,body{height:100%;margin:0;padding:0;overflow:hidden;position:fixed;width:10
         <label id="emptyHint" class="empty-hint" style="cursor:pointer">
           <input type="file" id="fp" accept="image/*" multiple class="real-file-input">
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="currentColor"><path d="M480-480ZM200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h320v80H200v560h560v-320h80v320q0 33-23.5 56.5T760-120H200Zm40-160h480L570-480 450-320l-90-120-120 160Zm440-320v-80h-80v-80h80v-80h80v80h80v80h-80v80h-80Z"/></svg>
-          <p>選擇照片</p><small>先選好一批，再慢慢做拼圖</small>
+          <p>選擇照片</p>
         </label>
         <div id="gcWrap"><canvas id="gc"></canvas><div id="cellOverlays"></div></div>
       </div>
